@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T15:11:07.753Z",
+  "updatedAt": "2026-12-08T22:08:27.536Z",
   "fx": {
     "USD_INR": 92.82,
-    "lastUpdated": "2026-12-08T15:11:01.892Z"
+    "lastUpdated": "2026-12-08T22:08:22.998Z"
   },
   "marketStatus": {
     "inMarketOpen": false,
@@ -84,73 +84,73 @@
       "source": "Baseline/Cache"
     },
     "GOOG": {
-      "price": 283.44,
-      "change": -0.54,
-      "changePercent": -0.19,
+      "price": 280.06,
+      "change": -3.92,
+      "changePercent": -1.38,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AMZN": {
-      "price": 258.27,
-      "change": 3.01,
-      "changePercent": 1.18,
+      "price": 259.43,
+      "change": 4.17,
+      "changePercent": 1.63,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "KKR": {
-      "price": 91.95,
-      "change": -0.89,
-      "changePercent": -0.95,
+      "price": 93.14,
+      "change": 0.3,
+      "changePercent": 0.32,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NVDA": {
-      "price": 131.09,
-      "change": 0.22,
-      "changePercent": 0.17,
+      "price": 129.86,
+      "change": -1.01,
+      "changePercent": -0.77,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AVGO": {
-      "price": 309.2,
-      "change": -1.02,
-      "changePercent": -0.33,
+      "price": 312.04,
+      "change": 1.82,
+      "changePercent": 0.59,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "MA": {
-      "price": 675.36,
-      "change": 0.81,
-      "changePercent": 0.12,
+      "price": 677.43,
+      "change": 2.88,
+      "changePercent": 0.43,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "UBER": {
-      "price": 62.66,
-      "change": -1.2,
-      "changePercent": -1.88,
+      "price": 62.38,
+      "change": -1.48,
+      "changePercent": -2.32,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AXON": {
-      "price": 390.01,
-      "change": 9.54,
-      "changePercent": 2.51,
+      "price": 397.42,
+      "change": 16.95,
+      "changePercent": 4.46,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "BRK-B": {
-      "price": 576.84,
-      "change": 0.56,
-      "changePercent": 0.1,
+      "price": 577.37,
+      "change": 1.09,
+      "changePercent": 0.19,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
