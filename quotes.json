@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T20:25:59.583Z",
+  "updatedAt": "2026-12-15T08:06:29.921Z",
   "fx": {
-    "USD_INR": 92.55,
-    "lastUpdated": "2026-12-14T20:25:55.441Z"
+    "USD_INR": 92.27,
+    "lastUpdated": "2026-12-15T08:06:24.876Z"
   },
   "marketStatus": {
     "inMarketOpen": false,
@@ -12,41 +12,41 @@
   },
   "quotes": {
     "BAJFINANCE.NS": {
-      "price": 1103.5,
-      "change": 7.5,
-      "changePercent": 0.68,
+      "price": 1094.9,
+      "change": -8.6,
+      "changePercent": -0.78,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "HDFCBANK.NS": {
-      "price": 875,
-      "change": 7.35,
-      "changePercent": 0.85,
+      "price": 880.7,
+      "change": 5.7,
+      "changePercent": 0.65,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "INFY.NS": {
-      "price": 1189.2,
-      "change": -14.8,
-      "changePercent": -1.23,
+      "price": 1179.4,
+      "change": -9.8,
+      "changePercent": -0.82,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NMDC.NS": {
-      "price": 66.18,
-      "change": -0.59,
-      "changePercent": -0.88,
+      "price": 66.78,
+      "change": 0.6,
+      "changePercent": 0.91,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NTPC.NS": {
-      "price": 319,
-      "change": 0.8,
-      "changePercent": 0.25,
+      "price": 319.05,
+      "change": 0.05,
+      "changePercent": 0.02,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
@@ -84,72 +84,72 @@
       "source": "Baseline/Cache"
     },
     "GOOG": {
-      "price": 264,
-      "change": -0.8,
-      "changePercent": -0.3,
+      "price": 263.04,
+      "change": -1.76,
+      "changePercent": -0.66,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AMZN": {
-      "price": 253.38,
-      "change": 0.99,
-      "changePercent": 0.39,
+      "price": 253.28,
+      "change": 0.89,
+      "changePercent": 0.35,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "KKR": {
-      "price": 87.68,
-      "change": -2.42,
-      "changePercent": -2.69,
+      "price": 87.19,
+      "change": -2.91,
+      "changePercent": -3.23,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NVDA": {
-      "price": 125.37,
-      "change": -2.16,
-      "changePercent": -1.69,
+      "price": 123.62,
+      "change": -3.91,
+      "changePercent": -3.07,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AVGO": {
-      "price": 351.33,
-      "change": 0.53,
-      "changePercent": 0.15,
+      "price": 348.12,
+      "change": -2.68,
+      "changePercent": -0.76,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "MA": {
-      "price": 658.82,
-      "change": -2.51,
-      "changePercent": -0.38,
+      "price": 656.65,
+      "change": -4.68,
+      "changePercent": -0.71,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "UBER": {
-      "price": 60.5,
-      "change": 0.13,
-      "changePercent": 0.22,
+      "price": 60.23,
+      "change": -0.14,
+      "changePercent": -0.23,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AXON": {
-      "price": 396.31,
-      "change": 2.23,
-      "changePercent": 0.57,
+      "price": 392.09,
+      "change": -1.99,
+      "changePercent": -0.5,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "BRK-B": {
-      "price": 561.41,
-      "change": 0.69,
+      "price": 561.38,
+      "change": 0.66,
       "changePercent": 0.12,
       "currency": "USD",
       "verified": true,
