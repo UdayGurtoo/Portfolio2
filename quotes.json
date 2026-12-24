@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T02:12:46.332Z",
+  "updatedAt": "2026-12-24T09:06:05.116Z",
   "fx": {
     "USD_INR": 92.91,
-    "lastUpdated": "2026-12-24T02:12:42.444Z"
+    "lastUpdated": "2026-12-24T09:05:59.990Z"
   },
   "marketStatus": {
     "inMarketOpen": false,
@@ -12,41 +12,41 @@
   },
   "quotes": {
     "BAJFINANCE.NS": {
-      "price": 1087,
-      "change": 19.3,
-      "changePercent": 1.81,
+      "price": 1070.4,
+      "change": -16.6,
+      "changePercent": -1.53,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "HDFCBANK.NS": {
-      "price": 865,
-      "change": 0.3,
-      "changePercent": 0.03,
+      "price": 860.2,
+      "change": -4.8,
+      "changePercent": -0.55,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "INFY.NS": {
-      "price": 1106,
-      "change": -12.1,
-      "changePercent": -1.08,
+      "price": 1085.1,
+      "change": -20.9,
+      "changePercent": -1.89,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NMDC.NS": {
-      "price": 65.44,
-      "change": 0.44,
-      "changePercent": 0.68,
+      "price": 65.02,
+      "change": -0.42,
+      "changePercent": -0.64,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NTPC.NS": {
-      "price": 319.4,
-      "change": 1.5,
-      "changePercent": 0.47,
+      "price": 314.75,
+      "change": -4.65,
+      "changePercent": -1.46,
       "currency": "INR",
       "verified": true,
       "source": "Yahoo/Google Verified"
