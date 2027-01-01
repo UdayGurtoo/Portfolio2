@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T12:11:21.007Z",
+  "updatedAt": "2027-01-01T18:37:52.219Z",
   "fx": {
     "USD_INR": 93.63,
-    "lastUpdated": "2027-01-01T12:11:08.587Z"
+    "lastUpdated": "2027-01-01T18:37:47.690Z"
   },
   "marketStatus": {
     "inMarketOpen": false,
@@ -60,28 +60,28 @@
       "source": "Yahoo/Google Verified"
     },
     "INF109K015M0": {
-      "price": 99.14,
+      "price": 99.25,
       "change": 0,
       "changePercent": 0,
       "currency": "INR",
       "verified": true,
-      "source": "Baseline/Cache"
+      "source": "AMFI NAV 08:00 AM IST"
     },
     "INF174K01LT0": {
-      "price": 163.171,
+      "price": 162.735,
       "change": 0,
       "changePercent": 0,
       "currency": "INR",
       "verified": true,
-      "source": "Baseline/Cache"
+      "source": "AMFI NAV 08:00 AM IST"
     },
     "INF200K01TE8": {
-      "price": 236.8527,
+      "price": 236.53,
       "change": 0,
       "changePercent": 0,
       "currency": "INR",
       "verified": true,
-      "source": "Baseline/Cache"
+      "source": "AMFI NAV 08:00 AM IST"
     },
     "GOOG": {
       "price": 277.68,
