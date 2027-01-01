@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T20:46:43.949Z",
+  "updatedAt": "2027-01-01T02:24:20.520Z",
   "fx": {
-    "USD_INR": 93.77,
-    "lastUpdated": "2026-12-31T20:46:39.044Z"
+    "USD_INR": 93.63,
+    "lastUpdated": "2027-01-01T02:24:14.738Z"
   },
   "marketStatus": {
     "inMarketOpen": false,
@@ -84,97 +84,97 @@
       "source": "AMFI NAV 08:00 AM IST"
     },
     "GOOG": {
-      "price": 276.84,
-      "change": -1.55,
-      "changePercent": -0.56,
+      "price": 277.68,
+      "change": -0.71,
+      "changePercent": -0.26,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NVDA": {
-      "price": 134.45,
-      "change": -2.22,
-      "changePercent": -1.62,
+      "price": 134.85,
+      "change": -1.82,
+      "changePercent": -1.33,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AMZN": {
-      "price": 269.74,
-      "change": -2.1,
-      "changePercent": -0.77,
+      "price": 270.02,
+      "change": -1.82,
+      "changePercent": -0.67,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AVGO": {
-      "price": 387.54,
-      "change": -6.15,
-      "changePercent": -1.56,
+      "price": 386.85,
+      "change": -6.84,
+      "changePercent": -1.74,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "GEV": {
-      "price": 792.76,
-      "change": -14.28,
-      "changePercent": -1.77,
+      "price": 796.68,
+      "change": -10.37,
+      "changePercent": -1.28,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AMAT": {
-      "price": 285.35,
-      "change": -5.78,
-      "changePercent": -1.99,
+      "price": 286.24,
+      "change": -4.89,
+      "changePercent": -1.68,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "UBER": {
-      "price": 58.3,
-      "change": 0.02,
-      "changePercent": 0.04,
+      "price": 58.37,
+      "change": 0.1,
+      "changePercent": 0.17,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "AXON": {
-      "price": 422.39,
-      "change": -10.67,
-      "changePercent": -2.46,
+      "price": 423.08,
+      "change": -9.98,
+      "changePercent": -2.3,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "NFLX": {
-      "price": 62.31,
-      "change": 0.03,
-      "changePercent": 0.05,
+      "price": 62.34,
+      "change": 0.06,
+      "changePercent": 0.1,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "KLAC": {
-      "price": 133.63,
-      "change": -3.66,
-      "changePercent": -2.67,
+      "price": 134.24,
+      "change": -3.05,
+      "changePercent": -2.22,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "ADSK": {
-      "price": 218.55,
-      "change": 2.36,
-      "changePercent": 1.09,
+      "price": 218.45,
+      "change": 2.26,
+      "changePercent": 1.05,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
     },
     "BURL": {
-      "price": 214.92,
-      "change": -1.85,
-      "changePercent": -0.85,
+      "price": 215.35,
+      "change": -1.42,
+      "changePercent": -0.66,
       "currency": "USD",
       "verified": true,
       "source": "Yahoo/Google Verified"
